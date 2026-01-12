@@ -1,0 +1,1 @@
+console.log("javascript is working");alert("hello from your new computer!");
